@@ -2,14 +2,27 @@
 
 const PROFILE = {
   name: "Büşra Sağdıç",
-  title: "Yazılım ve Veri Bilimi Öğrencisi",
+  title: "Zabıt Kâtibi · Adalet Mezunu",
   about:
-    "Veriden anlam çıkarmayı, küçük ama işe yarayan yazılımlar geliştirmeyi seviyorum. " +
-    "Bu sayfada GitHub'daki projelerimi bir arada bulabilirsin.",
+    "Necmettin Erbakan Üniversitesi Adalet bölümü mezunuyum. Yoğun iş temposunda sorumluluk bilinciyle " +
+    "çalışmayı, hızlı ve doğru yazı işleri yürütmeyi önemsiyorum. Boş zamanlarımda veri analizi ve " +
+    "yazılım üzerine projeler geliştiriyorum; bu sayfada GitHub'daki projelerimi bir arada bulabilirsin.",
   github: "busrasagdic",
   email: "",      // örn. "ad@ornek.com" — boş bırakılırsa gösterilmez
   linkedin: "",   // örn. "https://www.linkedin.com/in/kullanici"
-  skills: ["Python", "pandas", "scikit-learn", "Matplotlib", "Jupyter", "Git & GitHub"],
+  skills: [
+    "F Klavye · Net 93 kelime",
+    "Yazı işleri",
+    "Python",
+    "pandas",
+    "scikit-learn",
+    "Jupyter",
+    "Git & GitHub",
+  ],
+  education: [
+    { school: "Necmettin Erbakan Üniversitesi", field: "Adalet" },
+    { school: "Mehmet ve Münevver Kurban Anadolu Lisesi", field: "" },
+  ],
 };
 
 // Öne çıkan projeler. Buraya eklenmeyen herkese açık GitHub repoları

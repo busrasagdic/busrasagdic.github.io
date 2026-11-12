@@ -35,6 +35,13 @@
 
   PROFILE.skills.forEach((s) => $("skills").append(el("li", "chip", s)));
 
+  (PROFILE.education || []).forEach((e) => {
+    const li = el("li");
+    li.append(el("strong", "", e.school));
+    if (e.field) li.append(el("span", "", e.field));
+    $("education").append(li);
+  });
+
   // Öne çıkan projeler
   const card = (p) => {
     const c = el("article", "card");
