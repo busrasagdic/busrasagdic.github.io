@@ -8,7 +8,7 @@ const PROFILE = {
     "çalışmayı, hızlı ve doğru yazı işleri yürütmeyi önemsiyorum. Boş zamanlarımda veri analizi ve " +
     "yazılım üzerine projeler geliştiriyorum; bu sayfada GitHub'daki projelerimi bir arada bulabilirsin.",
   github: "busrasagdic",
-  email: "",      // örn. "ad@ornek.com" — boş bırakılırsa gösterilmez
+  email: "b9sagdic@icloud.com", // telefon numarası bilerek eklenmez
   linkedin: "",   // örn. "https://www.linkedin.com/in/kullanici"
   skills: [
     "F Klavye · Net 93 kelime",
