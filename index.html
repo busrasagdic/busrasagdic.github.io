@@ -5,47 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Büşra Sağdıç — Portfolyo</title>
   <meta name="description" content="Büşra Sağdıç'ın projeleri ve portfolyosu.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232a9d8f'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>B</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23171717'/><text x='50' y='70' font-size='62' text-anchor='middle' fill='%23f4f2ee' font-family='Georgia' font-style='italic'>B</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <img id="avatar" class="avatar" alt="" width="96" height="96">
-      <h1 id="name"></h1>
-      <p id="title" class="lead"></p>
-      <p id="about" class="about"></p>
-      <nav id="links" class="links"></nav>
+  <a class="skip" href="#projeler">İçeriğe geç</a>
+
+  <nav class="nav" aria-label="Ana menü">
+    <a href="#top" class="nav-home"><span class="num">01.</span>Ana sayfa</a>
+    <div class="nav-links">
+      <a href="#projeler"><span class="num">02.</span>Projeler</a>
+      <a href="#hakkimda"><span class="num">03.</span>Hakkımda</a>
+      <a href="#iletisim"><span class="num">04.</span>İletişim</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="mono hero-kicker"><span id="title"></span></p>
+      <h1 id="name" class="display"></h1>
+      <div class="hero-foot">
+        <p id="tagline" class="hero-tagline"></p>
+        <div id="links" class="hero-links"></div>
+      </div>
+      <div class="hero-meta mono">
+        <span>Portfolyo</span><span id="year-top"></span><span id="project-count"></span>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <section>
-      <h2>Yetenekler</h2>
-      <ul id="skills" class="chips"></ul>
+  <main>
+    <section id="projeler" class="section">
+      <div class="section-head">
+        <h2 class="display-sm"><em>Seçili</em> projeler</h2>
+        <p class="mono muted">( Öne çıkanlar )</p>
+      </div>
+      <div id="projects" class="featured"></div>
     </section>
 
-    <section>
-      <h2>Eğitim</h2>
-      <ul id="education" class="edu"></ul>
+    <section id="diger" class="section" hidden>
+      <p class="mono label">( Diğer projeler )</p>
+      <ol id="other" class="more"></ol>
     </section>
 
-    <section>
-      <h2>Projeler</h2>
-      <div id="projects" class="grid"></div>
+    <section id="hakkimda" class="section about">
+      <p class="mono label">( Hakkımda )</p>
+      <p id="about" class="about-text"></p>
+      <div id="skills" class="skill-groups"></div>
+      <div class="edu-wrap">
+        <p class="mono label">( Eğitim )</p>
+        <ul id="education" class="edu"></ul>
+      </div>
     </section>
 
-    <section id="other-section" hidden>
-      <h2>Diğer projeler</h2>
-      <div id="other" class="grid small"></div>
+    <section id="iletisim" class="section cta">
+      <p class="mono label">( İletişim )</p>
+      <h2 class="display">Birlikte <em>çalışalım</em></h2>
+      <p class="muted">Bir iş fırsatı, proje fikri ya da sadece merhaba demek için yazabilirsin.</p>
+      <a id="cta-mail" class="btn-pill" href="#">E-posta gönder <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <p>© <span id="year"></span> <span id="footer-name"></span></p>
+  <footer class="footer">
+    <span id="footer-name"></span>
+    <span class="mono">© <span id="year"></span></span>
+    <span id="footer-links" class="footer-links"></span>
+    <a href="#top" class="mono">Başa dön ↑</a>
   </footer>
 
   <script src="projects.js"></script>
