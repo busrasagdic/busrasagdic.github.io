@@ -36,6 +36,8 @@
   const [first, ...restName] = PROFILE.name.split(" ");
   const last = restName.join(" ");
   const nameEl = $("name");
+  nameEl.textContent = ""; // HTML'deki statik isim (SEO için) animasyonlu sürümle değiştirilir
+  nameEl.setAttribute("aria-label", PROFILE.name);
   let delay = 0;
   const addChars = (text, parent) => {
     [...text].forEach((c) => {
