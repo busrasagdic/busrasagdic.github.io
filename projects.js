@@ -29,6 +29,17 @@ const PROFILE = {
 // sayfa açıldığında otomatik olarak "Diğer projeler" altında listelenir.
 const PROJECTS = [
   {
+    repo: "memurol",
+    title: "MemurOl: Yapay Zekâ Destekli Kamu İlanı Eşleştirici",
+    description:
+      "Kamu ilanlarını eğitim, bölüm, KPSS, yaş ve il tercihine göre değerlendiren web uygulaması. " +
+      "Gemini/Ollama ile ilan metninden bilgi çıkarma, ilan bazlı AI yorumu ve sohbet asistanı içerir.",
+    tags: ["React", "Vite", "Tailwind CSS", "Gemini API", "Ollama", "GitHub Pages"],
+    image: "images/memurol.jpg",
+    demo: "https://busrasagdic.github.io/memurol/",
+    demoLabel: "Canlı demo",
+  },
+  {
     repo: "software-persona-veriden-tahmine",
     title: "Veriden Tahmine: EV Araç Tercih Analizi",
     description:
