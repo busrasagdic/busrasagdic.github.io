@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Büşra Sağdıç — Adalet Mezunu · Veri ve Yapay Zekâ Projeleri</title>
-  <meta name="description" content="Büşra Sağdıç'ın portfolyosu: Necmettin Erbakan Üniversitesi Adalet mezunu, zabıt kâtipliği ve yazı işleri; Python, makine öğrenmesi ve yapay zekâ destekli web projeleri (MemurOl, Veriden Tahmine).">
+  <meta name="description" content="Büşra Sağdıç'ın portfolyosu: Necmettin Erbakan Üniversitesi Adalet mezunu, zabıt kâtipliği ve yazı işleri; Python, makine öğrenmesi ve yapay zekâ destekli web projeleri (MemurOl, ContentFlow, göğüs kitlesi sınıflandırma, öğrenci başarı tahmini).">
   <meta name="author" content="Büşra Sağdıç">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f4f2ee">
@@ -36,61 +36,120 @@
 
   <!-- Arama motorları için yapılandırılmış veri -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://busrasagdic.github.io/#person",
-        "name": "Büşra Sağdıç",
-        "url": "https://busrasagdic.github.io/",
-        "image": "https://github.com/busrasagdic.png",
-        "jobTitle": "Zabıt Kâtibi",
-        "email": "mailto:b9sagdic@icloud.com",
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Necmettin Erbakan Üniversitesi" }
-        ],
-        "knowsAbout": ["Yazı işleri", "F Klavye", "Python", "pandas", "scikit-learn", "Makine öğrenmesi", "React", "Yapay zekâ"],
-        "sameAs": ["https://github.com/busrasagdic"]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://busrasagdic.github.io/#website",
-        "url": "https://busrasagdic.github.io/",
-        "name": "Büşra Sağdıç — Portfolyo",
-        "inLanguage": "tr-TR",
-        "author": { "@id": "https://busrasagdic.github.io/#person" }
-      },
-      {
-        "@type": "ItemList",
-        "name": "Projeler",
-        "itemListElement": [
-          {
-            "@type": "ListItem", "position": 1,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "MemurOl",
-              "description": "Yapay zekâ destekli kamu ilanı eşleştirici web uygulaması.",
-              "url": "https://busrasagdic.github.io/memurol/",
-              "applicationCategory": "WebApplication",
-              "operatingSystem": "Web",
-              "author": { "@id": "https://busrasagdic.github.io/#person" }
-            }
-          },
-          {
-            "@type": "ListItem", "position": 2,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Veriden Tahmine: Elektrikli Araç Tercih Analizi",
-              "description": "Karar ağacı ile elektrikli araç satın alma tercihini tahmin eden makine öğrenmesi projesi.",
-              "url": "https://github.com/busrasagdic/software-persona-veriden-tahmine",
-              "author": { "@id": "https://busrasagdic.github.io/#person" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://busrasagdic.github.io/#person",
+      "name": "Büşra Sağdıç",
+      "url": "https://busrasagdic.github.io/",
+      "image": "https://github.com/busrasagdic.png",
+      "jobTitle": "Zabıt Kâtibi",
+      "email": "mailto:b9sagdic@icloud.com",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Necmettin Erbakan Üniversitesi"
+        }
+      ],
+      "knowsAbout": [
+        "Yazı işleri",
+        "F Klavye",
+        "Python",
+        "pandas",
+        "scikit-learn",
+        "Makine öğrenmesi",
+        "React",
+        "Yapay zekâ"
+      ],
+      "sameAs": [
+        "https://github.com/busrasagdic"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://busrasagdic.github.io/#website",
+      "url": "https://busrasagdic.github.io/",
+      "name": "Büşra Sağdıç — Portfolyo",
+      "inLanguage": "tr-TR",
+      "author": {
+        "@id": "https://busrasagdic.github.io/#person"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Projeler",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "MemurOl",
+            "description": "Yapay zekâ destekli kamu ilanı eşleştirici web uygulaması.",
+            "url": "https://busrasagdic.github.io/proje.html?id=memurol",
+            "author": {
+              "@id": "https://busrasagdic.github.io/#person"
             }
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "ContentFlow — MemurOl içerik sistemi",
+            "description": "Yapay zekâ ile marka stratejisi, içerik takvimi, blog, görsel, video ve seslendirme.",
+            "url": "https://busrasagdic.github.io/proje.html?id=icerik-uretimi",
+            "author": {
+              "@id": "https://busrasagdic.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Göğüs Kitlesi Sınıflandırma",
+            "description": "Lojistik Regresyon ve Random Forest ile UCI Breast Cancer Wisconsin sınıflandırması.",
+            "url": "https://busrasagdic.github.io/proje.html?id=gogus-kitlesi",
+            "author": {
+              "@id": "https://busrasagdic.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Öğrenci Başarı Tahmini",
+            "description": "Karar ağacı ile öğrencinin dersi geçip geçmeyeceğini tahmin eden Python projesi.",
+            "url": "https://busrasagdic.github.io/proje.html?id=ogrenci-basari",
+            "author": {
+              "@id": "https://busrasagdic.github.io/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Veriden Tahmine: Elektrikli Araç Tercih Analizi",
+            "description": "Karar ağacı ile elektrikli araç satın alma tercihini tahmin eden makine öğrenmesi projesi.",
+            "url": "https://github.com/busrasagdic/software-persona-veriden-tahmine",
+            "author": {
+              "@id": "https://busrasagdic.github.io/#person"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -133,8 +192,11 @@
       <div id="projects" class="featured"></div>
       <noscript>
         <ul>
-          <li><a href="https://busrasagdic.github.io/memurol/">MemurOl — Yapay zekâ destekli kamu ilanı eşleştirici</a></li>
-          <li><a href="https://github.com/busrasagdic/software-persona-veriden-tahmine">Veriden Tahmine — Elektrikli araç tercih analizi</a></li>
+          <li><a href="https://busrasagdic.github.io/proje.html?id=memurol">MemurOl</a> — Yapay zekâ destekli kamu ilanı eşleştirici web uygulaması.</li>
+          <li><a href="https://busrasagdic.github.io/proje.html?id=icerik-uretimi">ContentFlow — MemurOl içerik sistemi</a> — Yapay zekâ ile marka stratejisi, içerik takvimi, blog, görsel, video ve seslendirme.</li>
+          <li><a href="https://busrasagdic.github.io/proje.html?id=gogus-kitlesi">Göğüs Kitlesi Sınıflandırma</a> — Lojistik Regresyon ve Random Forest ile UCI Breast Cancer Wisconsin sınıflandırması.</li>
+          <li><a href="https://busrasagdic.github.io/proje.html?id=ogrenci-basari">Öğrenci Başarı Tahmini</a> — Karar ağacı ile öğrencinin dersi geçip geçmeyeceğini tahmin eden Python projesi.</li>
+          <li><a href="https://github.com/busrasagdic/software-persona-veriden-tahmine">Veriden Tahmine: Elektrikli Araç Tercih Analizi</a> — Karar ağacı ile elektrikli araç satın alma tercihini tahmin eden makine öğrenmesi projesi.</li>
         </ul>
       </noscript>
     </section>

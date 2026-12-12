@@ -25,7 +25,6 @@
   };
 
   // ---------- Giriş ----------
-  document.title = PROFILE.name + " — Portfolyo";
   $("title").textContent = PROFILE.title;
   $("tagline").textContent = PROFILE.tagline || PROFILE.about;
   $("year-top").textContent = year;
@@ -74,9 +73,10 @@
   const projectCard = (p, i) => {
     const art = el("article", "project reveal");
 
+    const detailHref = p.detail ? "proje.html?id=" + encodeURIComponent(p.id) : "";
     const media = el("a", "project-media");
-    media.href = p.demo || gh + "/" + p.repo;
-    ext(media);
+    media.href = detailHref || p.demo || gh + "/" + p.repo;
+    if (!detailHref) ext(media);
     media.setAttribute("aria-label", p.title);
     if (p.image) {
       const img = el("img");
@@ -92,6 +92,7 @@
     media.append(el("span", "project-index mono", pad(i + 1) + " / " + pad(PROJECTS.length)));
     art.append(media);
 
+    if (p.program) art.append(el("p", "mono project-program", p.program));
     const head = el("div", "project-title");
     const h3 = el("h3", "", p.title);
     if (p.subtitle) h3.append(el("em", "", p.subtitle));
@@ -108,7 +109,8 @@
     if (p.description) art.append(el("p", "project-desc", p.description));
 
     const lk = el("div", "project-links mono");
-    const code = el("a", "", "Kodu gör ↗"); code.href = gh + "/" + p.repo; lk.append(ext(code));
+    if (detailHref) { const dt = el("a", "", "Projeyi incele →"); dt.href = detailHref; lk.append(dt); }
+    if (p.repo && p.repo !== PROFILE.github + ".github.io") { const code = el("a", "", "Kodu gör ↗"); code.href = gh + "/" + p.repo; lk.append(ext(code)); }
     if (p.demo) { const d = el("a", "", (p.demoLabel || "Canlı demo") + " ↗"); d.href = p.demo; lk.append(ext(d)); }
     art.append(lk);
     return art;
@@ -116,7 +118,7 @@
   PROJECTS.forEach((p, i) => $("projects").append(projectCard(p, i)));
 
   // ---------- Diğer projeler (GitHub API'den otomatik) ----------
-  const known = new Set(PROJECTS.map((p) => p.repo.toLowerCase()));
+  const known = new Set(PROJECTS.filter((p) => p.repo).map((p) => p.repo.toLowerCase()));
   known.add((PROFILE.github + ".github.io").toLowerCase());
   let total = PROJECTS.length;
   const updateCount = () => ($("project-count").textContent = pad(total) + " proje");

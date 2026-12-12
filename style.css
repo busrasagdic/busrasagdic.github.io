@@ -97,6 +97,7 @@ img { display: block; max-width: 100%; }
 .project:hover .project-media img { transform: scale(1.04); }
 .project-media .no-img { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--serif); font-style: italic; font-size: 64px; color: var(--muted); }
 .project-index { position: absolute; left: 12px; top: 10px; white-space: nowrap; background: var(--bg); padding: 3px 7px; }
+.project-program { margin: 18px 0 -10px; color: var(--accent); }
 .project-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
 .project-title h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3vw, 40px); margin: 0; line-height: 1; }
 .project-title h3 em { color: var(--muted); font-size: .6em; margin-left: 8px; }
