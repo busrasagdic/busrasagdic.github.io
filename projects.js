@@ -88,17 +88,17 @@ const PROJECTS = [
     },
   },
   {
-    id: "tumor-teshis",
+    id: "meme-kitlesi",
     program: "Makine ve Derin Öğrenme Uygulamaları",
-    title: "Tümör Teşhis Modeli",
-    subtitle: "Makine öğrenmesiyle iyi ve kötü huylu kitle ayrımı",
+    title: "Meme Kitlesi Sınıflandırma",
+    subtitle: "İyi huylu mu, kötü huylu mu? · Makine öğrenmesi ile teşhis desteği",
     description:
       "UCI Breast Cancer Wisconsin verisiyle (569 örnek, 30 özellik) Lojistik Regresyon ve Random Forest karşılaştırması. " +
       "En iyi model: Lojistik Regresyon — doğruluk 0.979, kötü huylu sınıfta recall 0.962.",
     categories: ["Makine öğrenmesi", "Sınıflandırma"],
     tags: ["Python", "scikit-learn", "Logistic Regression", "Random Forest", "GridSearchCV"],
     year: 2026,
-    image: "images/tumor-teshis.jpg",
+    image: "images/meme-kitlesi.jpg",
     demo: "https://colab.research.google.com/drive/1ZINUoGfktpmHOCo5Xb3S_AZl3LrxXDpj",
     demoLabel: "Colab'da aç",
     detail: {

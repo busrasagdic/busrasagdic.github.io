@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261213a">
+  <link rel="stylesheet" href="style.css?v=20261213b">
   <style>
     .pd { padding: 120px var(--pad) 40px; max-width: 1240px; margin: 0 auto; }
     .pd-kicker { color: var(--accent); margin: 0 0 12px; }
@@ -57,11 +57,13 @@
     <a href="./#projeler" class="mono">← Tüm projeler</a>
   </footer>
 
-  <script src="projects.js?v=20261213a"></script>
+  <script src="projects.js?v=20261213b"></script>
   <script>
   (function () {
     const $ = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
-    const id = new URLSearchParams(location.search).get("id");
+    const ESKI = { "tumor-teshis": "meme-kitlesi", "gogus-kitlesi": "meme-kitlesi" }; // eski bağlantılar
+    const ham = new URLSearchParams(location.search).get("id");
+    const id = ESKI[ham] || ham;
     const p = PROJECTS.find((x) => x.id === id);
     const root = document.getElementById("pd");
     if (!p) {
