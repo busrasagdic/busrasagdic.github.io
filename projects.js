@@ -90,8 +90,8 @@ const PROJECTS = [
   {
     id: "meme-kitlesi",
     program: "Makine ve Derin Öğrenme Uygulamaları",
-    title: "Meme Kitlesi Sınıflandırma",
-    subtitle: "İyi huylu mu, kötü huylu mu? · Makine öğrenmesi ile teşhis desteği",
+    title: "Makine Öğrenmesiyle İyi ve Kötü Huylu Kitle Ayrımı",
+    subtitle: "Meme kitlesi sınıflandırma · UCI Wisconsin veri seti",
     description:
       "UCI Breast Cancer Wisconsin verisiyle (569 örnek, 30 özellik) Lojistik Regresyon ve Random Forest karşılaştırması. " +
       "En iyi model: Lojistik Regresyon — doğruluk 0.979, kötü huylu sınıfta recall 0.962.",
