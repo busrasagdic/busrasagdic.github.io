@@ -36,10 +36,10 @@ const PROFILE = {
 // Buraya eklenmeyen herkese açık GitHub repoları "Diğer projeler" listesine otomatik eklenir.
 const PROJECTS = [
   {
-    id: "memurol",
-    repo: "memurol",
+    id: "hazirsan-ataniyoruz",
+    repo: "hazirsan-ataniyoruz",
     program: "Web Geliştirme; Yapay Zeka",
-    title: "MemurOl",
+    title: "Hazırsan Atanıyoruz",
     subtitle: "Yapay zekâ destekli kamu ilanı eşleştirici",
     description:
       "Kamu ilanlarını eğitim, bölüm, KPSS, yaş ve il tercihine göre değerlendiren web uygulaması. " +
@@ -47,8 +47,8 @@ const PROJECTS = [
     categories: ["Web", "Yapay zekâ"],
     tags: ["React", "Vite", "Tailwind CSS", "Gemini API", "Ollama"],
     year: 2026,
-    image: "images/memurol.jpg",
-    demo: "https://busrasagdic.github.io/memurol/",
+    image: "images/hazirsan-ataniyoruz.jpg",
+    demo: "https://busrasagdic.github.io/hazirsan-ataniyoruz/",
     demoLabel: "Uygulamayı aç",
     detail: {
       metrics: [["5", "Uygunluk kontrolü"], ["2", "AI sağlayıcısı"], ["0", "Sunucu / üyelik"]],
@@ -65,7 +65,7 @@ const PROJECTS = [
     repo: "busrasagdic.github.io",
     program: "Yapay Zeka ile İçerik Üretimi",
     title: "ContentFlow",
-    subtitle: "MemurOl için yapay zekâ destekli içerik sistemi",
+    subtitle: "Hazırsan Atanıyoruz için yapay zekâ destekli içerik sistemi",
     description:
       "Marka analizi, marka sesi rehberi, persona ve 4 içerik sütunu; 7 günlük takvim, SEO'lu blog, " +
       "RTF formülüyle 3 sosyal medya gönderisi, 3 görsel, 18 saniyelik video ve Gemini TTS seslendirme.",
@@ -78,7 +78,7 @@ const PROJECTS = [
     detail: {
       metrics: [["7", "Günlük takvim"], ["3", "Görsel + gönderi"], ["18 sn", "Tanıtım videosu"]],
       sections: [
-        ["Senaryo", "Gerçek bir marka olan MemurOl için, haftalık içerik üretim yükünü azaltan ve marka sesini tüm kanallarda tutarlı kılan bir içerik sistemi tasarlandı."],
+        ["Senaryo", "Gerçek bir marka olan Hazırsan Atanıyoruz için, haftalık içerik üretim yükünü azaltan ve marka sesini tüm kanallarda tutarlı kılan bir içerik sistemi tasarlandı."],
         ["Strateji", "Rakip analizi, marka kimliği kartı (renk, tipografi, görsel dil), Neden–Kime–Ne–Nasıl çerçevesi, iki persona ve tek sayfalık marka sesi rehberi hazırlandı."],
         ["Üretim", "Blog, sosyal medya metinleri, görseller ve video kurgusu yapay zekâ ile üretildi; seslendirme Google AI Studio'da Gemini TTS ile oluşturuldu."],
         ["Sorumlu kullanım", "Tüm içerikler marka sesi, telif ve halüsinasyon açısından kontrol edildi; kurgusal persona ve örnekler açıkça belirtildi; AI kullanım raporu ve prompt kütüphanesi eklendi."],
