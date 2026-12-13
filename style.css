@@ -39,6 +39,7 @@ img { display: block; max-width: 100%; }
 }
 .nav a { font-family: var(--serif); font-style: italic; font-size: 20px; text-decoration: none; color: var(--muted); transition: color .2s; }
 .nav a:hover, .nav-home { color: var(--ink) !important; }
+.nav-logo { display: inline-block; width: 30px; height: 30px; margin-right: 12px; vertical-align: -9px; }
 .nav .num { font-family: var(--mono); font-style: normal; font-size: 9px; margin-right: 3px; vertical-align: 2px; }
 .nav-links { display: flex; gap: clamp(14px, 3vw, 36px); }
 
